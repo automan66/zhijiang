@@ -49,7 +49,7 @@ git push -u origin main
 ## 实际执行结果
 
 - `git remote set-url origin git@github.com:automan66/zhijiang.git` ✅
-- 提交：`ddf0817`（3 个报告文件 + 本说明文件一起提交）✅
+- 提交：`00b9c98`（3 个报告文件 + 本说明文件一起提交）✅
 - `git push -u origin main` ✅，远端 `origin/main` 已更新到本机 HEAD。
 
 ## 验证
